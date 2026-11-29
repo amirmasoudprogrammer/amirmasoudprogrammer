@@ -1,37 +1,122 @@
-<div align="center">
-  <img src="./vRGM6iybBF.png" alt="" width="500px" />
+ <div align="center">
+
+  <img src="./vRGM6iybBF.png" alt="Amir Masoud Asadi Talab" width="500" />
+
+  <h1>Hi, I'm Amir Masoud 👋</h1>
+
+  <h3>Frontend Developer | React & Next.js</h3>
+
+  <p>
+    I build modern, responsive, and user-friendly web applications.
+  </p>
+
+  <p>
+    <a href="https://mramirmasoud.ir">Portfolio</a> •
+    <a href="https://github.com/amirmasoudprogrammer">GitHub</a> •
+    <a href="https://instagram.com/mramirmasoud.ir">Instagram</a>
+  </p>
+
+  <img src="https://komarev.com/ghpvc/?username=amirmasoudprogrammer&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+
 </div>
 
-<div align='center'>
-    <h1>
-    <a href='https://instagram.com/mramirmasoud.ir'>mramirmasoudprogrammer</a>
-  </h1>
-  <h4>This is amirmasoud Asadi Talab! A Junior Frontend Programmer</h4>
-</div>  
+---
 
-## 💻 Tech Stack:
+## 👨‍💻 About Me
 
-![phpstorm](https://img.shields.io/badge/phpstorm-%23E34F26.svg?style=for-the-badge&logo=phpstorm&logoColor=white) 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![sass](https://img.shields.io/badge/sass-%231572B6.svg?style=for-the-badge&logo=sass&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) 
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) 
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) 
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) 
-![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) 
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![vite](https://img.shields.io/badge/vite-%23E34F26.svg?style=for-the-badge&logo=vite&logoColor=white) 
-![threejs](https://img.shields.io/badge/threejs-%23E34F26.svg?style=for-the-badge&logo=vite&logoColor=white) 
+I'm **Amir Masoud Asadi Talab**, a Frontend Developer from Iran 🇮🇷
 
-## 🌐 Socials :
+I'm passionate about building modern web applications with clean code, reusable components, and thoughtful user experiences.
 
+- 💻 Focused on **React.js, Next.js, and TypeScript**
+- 🎨 Interested in modern UI/UX and responsive web design
+- ⚡ Experienced in working with APIs and state management
+- 🧩 Interested in scalable frontend architecture and reusable components
+- 🚀 Continuously learning and improving my development skills
+- 🌍 Open to freelance projects and remote collaboration worldwide
 
+---
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/mramirmasoud.ir)
-[![telegram](https://img.shields.io/badge/telegram-%23E4405F.svg?style=for-the-badge&logo=telegram&logoColor=white)](https://telegram.com/mramirmasoud_ir)
+## 🛠️ Tech Stack
 
+### Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,sass,bootstrap" />
+</p>
+
+### State Management & Data Fetching
+
+<p>
+  <img src="https://skillicons.dev/icons?i=redux" />
+</p>
+
+- Redux Toolkit
+- Zustand
+- TanStack Query (React Query)
+- REST APIs
+- GraphQL
+
+### UI Libraries & Forms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mui" />
+</p>
+
+- Material UI
+- React Hook Form
+- Zod
+- Responsive Design
+
+### Tools & Workflow
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vite,mongodb" />
+</p>
+
+- Git & GitHub
+- CI/CD (learning and implementing)
+- MongoDB
+- npm
+
+---
+
+## 📚 Currently Exploring
+
+- Three.js
+- Leaflet.js
+- Advanced Frontend Architecture
+- Testing and code quality
+
+---
+
+## 🚀 Featured Work
+
+Explore my projects and development work:
+
+- 🌐 **Portfolio:** [mramirmasoud.ir](https://mramirmasoud.ir)
+- 💻 **GitHub Repositories:** [Explore my repositories](https://github.com/amirmasoudprogrammer?tab=repositories)
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, collaborating on interesting projects, and exploring new opportunities.
+
+<p align="left">
+  <a href="https://github.com/amirmasoudprogrammer">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/mramirmasoud.ir">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://mramirmasoud.ir">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<div align="center">
+  <i>Building, learning, and improving — one commit at a time. 🚀</i>
+</div>
