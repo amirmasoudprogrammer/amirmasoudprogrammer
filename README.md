@@ -1,6 +1,5 @@
  <div align="center">
 
-  <img src="./vRGM6iybBF.png" alt="Amir Masoud Asadi Talab" width="500" />
 
   <h1>Hi, I'm Amir Masoud 👋</h1>
 
